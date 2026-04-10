@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuietKeys Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fb;
+      --panel: rgba(255,255,255,0.88);
+      --text: #142033;
+      --muted: #546276;
+      --border: rgba(20,32,51,0.1);
+      --accent: #1f8f73;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c131d;
+        --panel: rgba(17,24,39,0.9);
+        --text: #eef3f8;
+        --muted: #aab6c8;
+        --border: rgba(255,255,255,0.08);
+        --accent: #49c7a2;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(73,199,162,0.12), transparent 28rem),
+        radial-gradient(circle at bottom left, rgba(83,130,255,0.1), transparent 24rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+    }
+    h1, h2 { line-height: 1.1; margin: 0 0 14px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+    h2 { font-size: 1.1rem; margin-top: 28px; }
+    p, li { color: var(--muted); }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(31,143,115,0.12);
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      font-size: 0.9rem;
+    }
+    .contact {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(31,143,115,0.08);
+    }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    .note {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(31,143,115,0.08);
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="eyebrow">QuietKeys</div>
+      <h1>Support</h1>
+      <p>QuietKeys is a menu bar utility that gives you a temporary dark cleaning surface and helps reduce accidental typing or pointer movement while cleaning your Mac.</p>
+
+      <h2>Contact</h2>
+      <div class="contact">
+        <div>Email: <a href="mailto:idrisuludev@gmail.com">idrisuludev@gmail.com</a></div>
+        <div>Phone: +90 531 929 36 69</div>
+        <div>Address: Atakent Mahallesi, Kamelya Sokak, 501 Ada, C16/2 Blok, Kucukcekmece, Istanbul, Turkiye</div>
+      </div>
+
+      <h2>How to use QuietKeys</h2>
+      <ul>
+        <li>Open QuietKeys from the menu bar.</li>
+        <li>Select <strong>Start Cleaning Mode</strong>.</li>
+        <li>Clean your display or keyboard while the dark surface is active.</li>
+        <li>Hold <strong>Esc</strong> for 2 seconds to return to normal control.</li>
+      </ul>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If keyboard blocking does not work as expected, open macOS System Settings and allow Input Monitoring for QuietKeys.</li>
+        <li>If the app still does not behave as expected, quit QuietKeys and reopen it.</li>
+        <li>Hardware-specific system keys can behave differently across Mac models and macOS versions.</li>
+      </ul>
+
+      <h2>Billing and refunds</h2>
+      <p>App Store billing, refunds, and payment processing are handled by Apple. If you need help with a refund, use Apple's purchase support flow.</p>
+
+      <h2>Privacy</h2>
+      <p>QuietKeys does not collect or sell personal data. See the <a href="./privacy-policy.html">privacy policy</a> for details.</p>
+
+      <div class="note">
+        QuietKeys support contact information is provided here for App Store users and Apple review requirements.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
